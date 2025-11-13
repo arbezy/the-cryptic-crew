@@ -1,10 +1,21 @@
-anagram_spotting_task:
+anagram_task:
   description: >
-    Look through clue for words that could indicate an anagram
-    and possible anagrams.
+    1. Look through clue for words that could indicate an anagram.
+    2. If you find an indicator then anagram the word or words adjacent
+    to the indicator words.
+    3. Make a note of any valid words or components of words produced
+    by scrambling the letters.
   expected_output: >
-    An assessment of whether the clue indicates an anagram; the word
-    or words that indicate an anagram if you think one is present and
-    any possible anagrams that are valid words.
+    If you think that the clue contains an anagram, return the possible
+    anagram results.
   agent: anagram_enthusiast
 
+selector_task:
+  description: >
+    1. Look through clue for words that could indicate selection wordplay.
+    2. If you find a selection wordplay indicator then figure out what
+    the letters the indicator wants you to take from a word or words.
+    3. Look at the other words in the clue, select the letters in the
+    method you previously identified. 
+    4. Make a note of valid words or components of words from the 
+    selection. This doesn't have to be a meaningful component of a word.
