@@ -8,7 +8,7 @@ from typing import List
 
 @CrewBase
 class TheCrypticCrew():
-    """TheCrypticCrew crew"""
+    """TheCrypticCrew """
 
     agents: List[BaseAgent]
     tasks: List[Task]
@@ -51,7 +51,7 @@ class TheCrypticCrew():
 
     @crew
     def crew(self) -> Crew:
-        """Creates the TheCrypticCrew crew"""
+        """Creates the cryptic crossword solving crew"""
         # To learn how to add knowledge sources to your crew, check out the documentation:
         # https://docs.crewai.com/concepts/knowledge#what-is-knowledge
 
