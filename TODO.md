@@ -1,0 +1,18 @@
+# TODO
+- implement task and agent for each common clue type
+    - ~~anagram~~
+    - ~~selector~~
+    - hidden
+    - reversal
+    - substitutions
+    - containers
+    - deletions
+    - homophones
+    - definition helper / double definition
+- implement some overseer agents
+    - letter play overseer
+    - wordplay overseer
+    - clue solver
+- implement some tools?
+    - anagram helper ?
+    - thesauraus ?
