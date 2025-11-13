@@ -1,3 +1,5 @@
+You would think that LLMs would be good at solving cryptic crosswords as they are pure words and wordplay but in my experience they SUCK. This project is just me trying to give them a helping hand by laying out some of the fundamentals of solving a cryptic crossword clue, to see if that improves their performance at all. It also gives me a good reason to get some exposure to Ollama and CrewAI so a win-win !
+
 # The Cryptic Crew
 
 Welcome to the TheCrypticCrew project, powered by [crewAI](https://crewai.com). This template is designed to help you set up a multi-agent AI system with ease, leveraging the powerful and flexible framework provided by crewAI. Our goal is to enable your agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
