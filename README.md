@@ -1,3 +1,5 @@
+# Work-In-Progress
+
 You would think that LLMs would be good at solving cryptic crosswords as they are pure words and wordplay but in my experience they SUCK. This project is just me trying to give them a helping hand by laying out some of the fundamentals of solving a cryptic crossword clue, to see if that improves their performance at all. It also gives me a good reason to get some exposure to Ollama and CrewAI so a win-win !
 
 # The Cryptic Crew
